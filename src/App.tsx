@@ -20,7 +20,7 @@ const projects: Project[] = [
   {
     name: "June",
     description:
-      "speak instead of typing, in any Mac app.",
+      "a fast, accurate voice-to-text app for Mac. write at the speed of thought.",
     to: "/june",
     isNew: true,
   },

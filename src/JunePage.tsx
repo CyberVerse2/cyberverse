@@ -84,7 +84,7 @@ export function JunePage() {
             margin: "0 0 1rem",
           }}
         >
-          Speak instead of typing, in any app on your Mac.
+          Write at the speed of thought.
         </p>
         <p
           style={{
@@ -95,9 +95,8 @@ export function JunePage() {
             margin: 0,
           }}
         >
-          June turns rough speech into clean, ready-to-send writing right where
-          your cursor is — in Slack, email, docs, or your editor. Works offline
-          on your Mac or with cloud cleanup, free with no account.
+          June is a beautiful voice-to-text app for Mac that turns your voice
+          into clear writing — fast, accurate, and instant in any app.
         </p>
       </section>
 
