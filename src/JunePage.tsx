@@ -77,30 +77,27 @@ export function JunePage() {
         </div>
         <p
           style={{
-            fontSize: "1.65rem",
-            fontWeight: 400,
-            lineHeight: 1.55,
+            fontSize: "1.8rem",
+            fontWeight: 500,
+            lineHeight: 1.4,
             color: "var(--text)",
-            margin: "0 0 1.4rem",
+            margin: "0 0 1rem",
           }}
         >
-          Your brain moves faster than your keyboard. By the time you finish
-          typing a prompt, an email, or a half-formed idea, you've already
-          smoothed out the best parts.
+          Speak instead of typing, in any app on your Mac.
         </p>
         <p
           style={{
-            fontSize: "1.65rem",
+            fontSize: "1.6rem",
             fontWeight: 400,
             lineHeight: 1.55,
             color: "var(--text-secondary)",
             margin: 0,
           }}
         >
-          June gets out of the way. Hold a key, talk like you're thinking out
-          loud, let go — the words are already sitting where your cursor was. No
-          account, no $15/mo tax on your own voice, and it runs right on your
-          Mac even when the Wi-Fi dies.
+          June turns rough speech into clean, ready-to-send writing right where
+          your cursor is — in Slack, email, docs, or your editor. Works offline
+          on your Mac or with cloud cleanup, free with no account.
         </p>
       </section>
 
