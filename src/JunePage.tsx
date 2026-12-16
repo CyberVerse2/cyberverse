@@ -9,24 +9,6 @@ const JUNE_DOWNLOAD_URL =
 const JUNE_CHECKSUM_URL =
   "https://github.com/CyberVerse2/june-releases/releases/latest/download/June.dmg.sha256";
 
-const points = [
-  {
-    title: "works anywhere you type",
-    detail:
-      "Slack, email, notes, browser, docs — wherever your cursor is, June writes there.",
-  },
-  {
-    title: "works offline, no account",
-    detail:
-      "runs right on your Mac by default, so your voice stays on your machine and it works even without internet.",
-  },
-  {
-    title: "cleans up what you say",
-    detail:
-      "cuts filler words, remembers names and phrases you use often, and lets you highlight any text and tell June how to rewrite it.",
-  },
-];
-
 export function JunePage() {
   const [downloaded, setDownloaded] = useState(false);
 
@@ -63,22 +45,22 @@ export function JunePage() {
 
       <section
         className="fade-in"
-        style={{ marginBottom: "2.2rem", animationDelay: "0.04s" }}
+        style={{ marginBottom: "2.4rem", animationDelay: "0.04s" }}
       >
         <div
           style={{
             display: "flex",
             alignItems: "center",
             gap: "1.2rem",
-            marginBottom: "1rem",
+            marginBottom: "1.4rem",
           }}
         >
           <img
-            src="/june-icon.svg"
+            src="/june-icon-glass.png"
             alt="June app icon"
-            width={40}
-            height={40}
-            className="june-mark"
+            width={52}
+            height={52}
+            className="june-mark-glass"
           />
           <h1
             style={{
@@ -97,19 +79,34 @@ export function JunePage() {
           style={{
             fontSize: "1.65rem",
             fontWeight: 400,
-            lineHeight: 1.5,
+            lineHeight: 1.55,
+            color: "var(--text)",
+            margin: "0 0 1.4rem",
+          }}
+        >
+          Your brain moves faster than your keyboard. By the time you finish
+          typing a prompt, an email, or a half-formed idea, you've already
+          smoothed out the best parts.
+        </p>
+        <p
+          style={{
+            fontSize: "1.65rem",
+            fontWeight: 400,
+            lineHeight: 1.55,
             color: "var(--text-secondary)",
             margin: 0,
           }}
         >
-          stop typing everything out. hold a key, talk like you normally do, and
-          June writes it for you in any app.
+          June gets out of the way. Hold a key, talk like you're thinking out
+          loud, let go — the words are already sitting where your cursor was. No
+          account, no $15/mo tax on your own voice, and it runs right on your
+          Mac even when the Wi-Fi dies.
         </p>
       </section>
 
       <section
         className="fade-in"
-        style={{ marginBottom: "3rem", animationDelay: "0.08s" }}
+        style={{ marginBottom: "3.2rem", animationDelay: "0.08s" }}
       >
         <div
           style={{
@@ -138,7 +135,7 @@ export function JunePage() {
             fontSize: "1.35rem",
             lineHeight: 1.5,
             color: "rgba(11, 18, 32, 0.62)",
-            marginTop: "0.9rem",
+            marginTop: "0.8rem",
             marginBottom: 0,
           }}
         >
@@ -154,47 +151,7 @@ export function JunePage() {
         </p>
       </section>
 
-      <section
-        aria-label="Details"
-        style={{
-          marginBottom: "2.8rem",
-          display: "flex",
-          flexDirection: "column",
-          gap: "1.8rem",
-        }}
-      >
-        {points.map((item, index) => (
-          <Reveal key={item.title} delay={index * 0.04}>
-            <div>
-              <h2
-                style={{
-                  fontSize: "1.7rem",
-                  fontWeight: 500,
-                  lineHeight: 1.4,
-                  color: "var(--text)",
-                  margin: 0,
-                }}
-              >
-                {item.title}
-              </h2>
-              <p
-                style={{
-                  fontSize: "1.55rem",
-                  fontWeight: 400,
-                  lineHeight: 1.5,
-                  color: "var(--text-secondary)",
-                  marginTop: "0.25rem",
-                  marginBottom: 0,
-                }}
-              >
-                {item.detail}
-              </p>
-            </div>
-          </Reveal>
-        ))}
-      </section>
-
-      <Reveal delay={0.12}>
+      <Reveal delay={0.1}>
         <section>
           <p
             style={{

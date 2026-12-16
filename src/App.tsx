@@ -20,7 +20,7 @@ const projects: Project[] = [
   {
     name: "June",
     description:
-      "just talk and it types for you, anywhere on your Mac.",
+      "for when your brain is moving faster than your fingers.",
     to: "/june",
     isNew: true,
   },
