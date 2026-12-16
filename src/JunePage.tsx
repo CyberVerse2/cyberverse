@@ -58,8 +58,8 @@ export function JunePage() {
           <img
             src="/june-icon-glass.png"
             alt="June app icon"
-            width={52}
-            height={52}
+            width={44}
+            height={44}
             className="june-mark-glass"
           />
           <h1
