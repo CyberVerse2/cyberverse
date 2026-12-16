@@ -1,18 +1,34 @@
 import { useEffect } from "react";
 import {
+  Link,
   Route,
   Routes,
   useLocation,
 } from "react-router-dom";
+import { JunePage } from "./JunePage";
 import { Reveal } from "./Reveal";
 
-const projects = [
+type Project = {
+  name: string;
+  description: string;
+  url?: string;
+  to?: string;
+  isNew?: boolean;
+};
+
+const projects: Project[] = [
+  {
+    name: "June",
+    description:
+      "just talk and it types for you, anywhere on your Mac.",
+    to: "/june",
+    isNew: true,
+  },
   {
     name: "Munari",
     description:
       "your design agent that helps you bring your ideas to life.",
     url: "https://munari.app",
-    isNew: true,
   },
   {
     name: "Brainrot",
@@ -44,19 +60,33 @@ function ProjectList() {
                 gap: "0.8rem",
               }}
             >
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  fontSize: "1.8rem",
-                  fontWeight: 500,
-                  lineHeight: 1.4,
-                  textDecoration: "none",
-                }}
-              >
-                {project.name}
-              </a>
+              {project.to ? (
+                <Link
+                  to={project.to}
+                  style={{
+                    fontSize: "1.8rem",
+                    fontWeight: 500,
+                    lineHeight: 1.4,
+                    textDecoration: "none",
+                  }}
+                >
+                  {project.name}
+                </Link>
+              ) : (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: "1.8rem",
+                    fontWeight: 500,
+                    lineHeight: 1.4,
+                    textDecoration: "none",
+                  }}
+                >
+                  {project.name}
+                </a>
+              )}
               {project.isNew && (
                 <span className="new-label">
                   new
@@ -105,6 +135,7 @@ function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/june" element={<JunePage />} />
         <Route path="*" element={<Home />} />
       </Routes>
     </>
